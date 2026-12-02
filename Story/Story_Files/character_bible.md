@@ -1,14 +1,14 @@
 # character_bible.md — Characters, Arcs & Voice
 
-*Who they are, what they want, how they change, how they sound. Locked material; open items point to the conflicts/decision material. Detailed world rules live in `world_bible.md`.*
+*Character continuity, current-version events and voice. Explicit author locks remain binding; descriptions of arcs, core flaws, themes and motivations are working interpretations unless independently established by an author ruling. Do not prescribe behavior to prove them. See [Creative Intent](../../Creative-Intent-and-Human-Questions.md) (R75). Detailed world rules live in `world_bible.md`.*
 
 ---
 
 ## ELIZABETH
 
-**Arc:** Pulled → Pushing → Choosing. A woman who begins by complying under pressure and climbs toward genuine agency without buying power from anyone else's system.
+**Current-version reading:** Pulled → Pushing → Choosing. Elizabeth's relationship with participation and self-direction is worth exploring, not a transformation she must perform according to a fixed sequence.
 
-**Flaw at the start:** Not passivity exactly — *compliance under pressure*. She accommodates, extends the generous interpretation, hands over what's asked before she's thought about whether to. (Chapter 1: she hands over the cookbook because a stranger demands it and the door is breaking — reflexive giving before thinking. Only a page is consumed by the spell; the book survives Ch1.) The ladder is her climbing away from this. The broader Chapter 1 setup now has Pathwell passing as a party guest before wandering into Elizabeth's slightly open apartment; exact party logistics and how much appears on-page remain open.
+**Flaw at the start:** Not passivity exactly — *compliance under pressure*. She accommodates, extends the generous interpretation, hands over what's asked before she's thought about whether to. (Chapter 1: she hands over the cookbook because a stranger demands it and the door is breaking — reflexive giving before thinking. Only a page is consumed by the spell; the book survives Ch1.) How her habits evolve is a question for the story. The broader Chapter 1 setup now has Pathwell passing as a party guest before wandering into Elizabeth's slightly open apartment; exact party logistics and how much appears on-page remain open.
 
 **Before the book (bt 7274, R63):** Elizabeth lived with Nana and was her primary caregiver through her last years, in Nana's house: pill organizers, the thirteen stairs, cooking from the cookbook for her. After Nana died she packed the house, kept the cookbook, the spoon and her diary, and moved across the city. The welcome party three weeks later is her new life. Shown once, in the Ch3 blackout memory; elsewhere it should surface only through behavior (staying busy, listening for someone upstairs), never as a speech.
 
@@ -18,11 +18,11 @@
 
 She does not prune, imbue, cast emotional-text magic, or possess a hidden special magical sensitivity. She can own, carry, surrender, donate, position, or provide access to charged objects; she can participate physically in magical circumstances; and she can be affected by ambient charge or a directed echo because ordinary non-practitioners can experience those things.
 
-Her choices matter precisely because they remain **human choices**, not because the story eventually rewards her with magical ability.
+Her nonmagical status is an author commitment, not an obligation to prove a thesis about human worth.
 
-### The agency ladder
+### The agency ladder — current-version events, not a progression requirement
 
-Each rung must be something Elizabeth does, not a door someone else opens for her. The exact numbering can shift with revision, but these are the locked actions/turns:
+These selected actions remain part of the existing version, subject to the author's decisions. Their ordering is not a mandatory model for future character development:
 
 1. **She follows because Pathwell still has the cookbook.** She stops simply absorbing what has happened and pursues something that is hers.
 2. **Reclaims what is hers, then chooses the portal (Ch3).** She retrieves the diary/cookbook rather than meekly leaving them with Pathwell, then puts her books on his stack and enters the Space Between by choice. This replaces the stale "orders lo mein" agency rung from older planning material.
@@ -38,7 +38,7 @@ Each rung must be something Elizabeth does, not a door someone else opens for he
 
 **Diary / fire — locked:** there is no diary buyback (removed by the author; Interview, Continued 16). The diary stays in the Camp archive after Elizabeth gives it. During the archive fire it's within her reach, and she runs past it, and past the cookbook, to rescue the child pinned inside. **The diary is destroyed by ordinary fire because Elizabeth leaves it behind.** She doesn't use it as a magical tool and doesn't destroy it herself. (Updated 2026-09-30 to the Bible interview's later lock; see [revision Decisions](../Revision/Decisions.md).)
 
-**Voice/handling notes:** body knows first (physical sensation before narrated emotion). Her instinct toward courtesy and accommodation is the thing the book dismantles. First taste of mattering = discomfort ("She was used to not being looked at that way. She wasn't sure she liked it.") — that's the thesis in miniature; state it once, never expand.
+**Voice/handling notes:** body knows first (physical sensation before narrated emotion). Courtesy and accommodation are habits that may be helpful, limiting or both. Her discomfort with being noticed ("She was used to not being looked at that way. She wasn't sure she liked it.") is an example of her experience, not a required thematic reading.
 
 ---
 

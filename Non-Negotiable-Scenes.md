@@ -1,6 +1,6 @@
 # Non-Negotiable Scenes
 
-**These ten scenes must exist in the current manuscript. They are the structural pillars of this edited version.** The Chapter 14–18 climax beats below reflect the author's November 24, 2026 direction, superseding the October blob-death staging. Earlier staging remains in decision history; the broader exploratory story review may revisit structure separately.
+**These ten scenes must exist in the current manuscript. They are the structural pillars of this edited version.** The Chapter 14–18 climax beats below reflect the author's November 24, 2026 direction, superseding the October blob-death staging. Earlier staging remains in decision history; the broader exploratory story review may revisit structure separately. Under [R75](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision), assess what each scene contributes independently of the former thesis; the current author-selected beats are not revoked by that review. See [Creative Intent](Creative-Intent-and-Human-Questions.md).
 
 > **Status, 2026-11-24:** The author selected the directly fatal reintegration and the late admission that Pathwell could have stopped but did not want to (R73). The original October blob-capture death (R45–R47) is superseded in this edited version. Chapters 14–18 have been updated; a fresh independent full-context reader/voice pass is still pending. [Decisions](Story/Revision/Decisions.md), [Pass Log](Story/Revision/Pass-Log.md).
 

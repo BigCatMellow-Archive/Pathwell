@@ -6,7 +6,7 @@
 
 ## The manuscript
 
-**P124 creative-foundation reset (2026-12-02):** [Creative Intent and Human Questions](Creative-Intent-and-Human-Questions.md) adopted as active creative target (R75). Former thesis historical, not a proof requirement. Agent instructions, writing principles and revision diagnostic reconciled. Downstream reference review in progress. No changes to story prose, established magic or chapter levels.
+**P124 creative-foundation reset (2026-12-02):** [Creative Intent and Human Questions](Creative-Intent-and-Human-Questions.md) adopted as active creative target (R75). Former thesis historical, not a proof requirement. Agent instructions, writing principles and revision diagnostic reconciled. Downstream framing reconciled; [initial review findings](Story/Revision/Emergence/GOALS-VERSUS-RULES-AUDIT-2026-11-17.md#2026-12-02--creative-foundation-adopted-first-downstream-review-r75p124) cover canon, character/world bibles, scene targets, contracts and the Camp trial. Full chapter-by-chapter review remains to be done in scope. No changes to story prose, established magic or chapter levels.
 
 **P123 creative-method update (2026-12-02):** The author reaffirmed "Write the Sequel" for worldbuilding and creative inquiry. The [question-necessity gate](Writing-Principles.md#1-write-the-sequel) is now required by [AGENTS](AGENTS.md#4-what-needs-the-author); the universal origin of magic is deferred, not a required decision. [R74](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision) / [P123](Story/Revision/Pass-Log.md#p123-2026-12-02-write-the-sequel-question-necessity-gate). No manuscript, magic rules, or chapter levels changed.
 

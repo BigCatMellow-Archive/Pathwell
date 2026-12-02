@@ -4,11 +4,9 @@
 
 ---
 
-## THE CONTROLLING IDEA
+## CREATIVE FOUNDATION
 
-Freedom is preserved when a person chooses to act despite uncertainty, because the act of choosing — not the outcome — is what makes you human.
-
-Stated as the book's argument: **agency and human mattering exist independent of pruning, leverage, or any system that sells a future for power.** Elizabeth matters because her choices are her own. That is the thesis, and it is load-bearing.
+[Creative Intent and Human Questions](../../Creative-Intent-and-Human-Questions.md) owns creative direction (R75). This page owns established facts, mechanics and selected beats, not philosophical conclusions. Interpretive descriptions of determinism or agency below are readings of the current version, not proof requirements or universal metaphysics.
 
 ---
 
@@ -57,9 +55,9 @@ Do not confuse pruning spillage with the non-reusable **emotional residue** that
 Nobody in this world is born fated. People *become* more deterministic by selling their futures.
 - **Pathwell** narrowed himself one transaction at a time.
 - **Shade** is maximal determinism — he is made of foreclosed/discarded possibility.
-- **Elizabeth** is the opposite pole: she has never sold her future. Her future is unmortgaged. This is why she can be the thesis — the world's machinery can put danger in her path, but it cannot make her choices for her.
+- **Elizabeth** has never sold her future. Her future is unmortgaged.
 
-The world's causes deliver a person to the intersection. What they do standing in it is the only thing that was ever theirs. This is the compatibilist spine, encoded as mechanics.
+The former compatibilist interpretation of these mechanics is exploratory, not an established answer about humanity or freedom. The actual pruning and Shade rules remain unchanged.
 
 **Vocabulary discipline:** There are no "timelines." What gets sold is *possibility*, not branches. Shade is not an alternate-timeline Pathwell; he is foreclosed potential given flesh in the one world that exists. Do not let timeline thinking into the prose.
 
@@ -72,7 +70,7 @@ The world's causes deliver a person to the intersection. What they do standing i
 - She can experience ambient charge and can receive an emotional echo directed through a working because ordinary non-practitioners can be affected by those phenomena.
 - **Giving the diary to Camp Cunnan's archive is not magic.** It is a voluntary surrender of ownership and of a private tether to her past.
 - Any draft in which Elizabeth uses the diary as a magical weapon is wrong.
-- Her agency is a ladder. Each rung must be something she climbs herself, not a door someone else opens for her. (Full ladder in `character_bible.md`.)
+- The current sequence of Elizabeth's choices is recorded in `character_bible.md`; no mandatory agency ladder follows from those events.
 
 ---
 
@@ -100,7 +98,7 @@ These happen in roughly this order. Exact mechanics of currently unresolved tran
 
 ---
 
-## THE THREE RHYTHMS (Elizabeth's arc in simplest form)
+## THE THREE RHYTHMS (a reading of the current manuscript, not a required arc)
 
 **Pulled → Pushing → Choosing.**
 - Opening beat: "it was the crash that woke her" + "Ready? / No. / Perfect."

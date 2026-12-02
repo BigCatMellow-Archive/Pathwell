@@ -1,6 +1,8 @@
 # Pathwell Harada chart
 
-**Status: active chart, v4 thematic candidate, 2026-10-21. A planning view of the book, not part of the manuscript and not an authority over it.** The [order of authority](../README.md#order-of-authority) still decides: the author's rulings, then the book's targets, then canon. Where the chart and the chapters disagree, the chapters win and the chart gets fixed.
+**Status: interpretive reference under review (R75), v4 thematic candidate, 2026-10-21. A planning view of the book, not part of the manuscript and not an authority over it.** The [order of authority](../README.md#order-of-authority) still decides: the author's rulings, then the book's targets, then canon. Where the chart and the chapters disagree, the chapters win and the chart gets fixed.
+
+Under [Creative Intent](../../../Creative-Intent-and-Human-Questions.md), the central message and character arguments are possible interpretations, not development targets. No new central message or chart rebuild is needed now.
 
 The chart currently proposes **“Control is not competence; others pay when you decide for them.”** as its central *working* message, derived from the author's existing controlling-idea page and direct chapter evidence, **not yet approved final theme wording**. Around it are four individual character arguments (Elizabeth, Pathwell, Shade, Stansbury), a Camp/Mama Baga collective counterexample, and three story engines (the false target, the price of magical spending, the changed meaning of the first and last pages). Any significant box opens recursively as deep as the story warrants, without padding to eight. All 407 manuscript quotations remain source-checked, but quotation matching alone does not prove that an unprimed reader experiences the theme. See the [full 18-chapter thematic audit](THEMATIC_AUDIT_2026-10-21.md).
 

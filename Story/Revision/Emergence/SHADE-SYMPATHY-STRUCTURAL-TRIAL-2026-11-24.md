@@ -1,5 +1,7 @@
 # Shade: earn reader sympathy before the forced reintegration — structural trial
 **Date:** 2026-11-24
+
+**R75 review (2026-12-02):** Retain the author's goal of reader recognition and sympathy and the observation that Camp time feels compressed. The specific misstep → cost → return cycle is a candidate, not a required relationship shape. Explore an ordinary Camp day and Shade's independent interests first; discover whether friction, recurrence or quiet aftermath naturally arise. Do not add a forced mistake, overnight interval or magical delay merely to engineer grief. Preserve R73 and actual pursuit chronology unless separately changed.
 **Status:** Proposed architecture / informed editorial diagnosis. **NOT a chapter rewrite, an author-selected scene, or a lock.**
 **Authority:** The author's latest aim is not necessarily to make readers *like* Shade; readers should recognize something of themselves in him, feel sympathy for his struggle, and experience his death as a personal loss. The direct-fatal reintegration remains selected under [R73](../Decisions.md#the-authors-rulings-for-this-revision). The novel should **live in its questions**, not explain Shade's psychology until none are left (author interview §§37–39).
 

@@ -6,9 +6,9 @@
 
 | File | Owns | Note |
 | --- | --- | --- |
-| [canon.md](canon.md) | The controlling idea, the magic's core rules, Elizabeth's hard constraints, the non-negotiable story beats | Beats 5, 9, 11 and 12 brought into line with the interview on 2026-09-30 |
+| [canon.md](canon.md) | The magic's core rules, Elizabeth's hard constraints, the non-negotiable story beats | Beats 5, 9, 11 and 12 brought into line with the interview on 2026-09-30 |
 | [world_bible.md](world_bible.md) | How the world works, in detail | The diary-buyback note corrected on 2026-09-30 |
-| [character_bible.md](character_bible.md) | Arcs, flaws, voices, per-character locked beats | Six stale lines (buyback, crash, ending, Shade's death) corrected on 2026-09-30 |
+| [character_bible.md](character_bible.md) | Character facts, possible readings, voices, per-character locked beats | Six stale lines (buyback, crash, ending, Shade's death) corrected on 2026-09-30 |
 | [glossary.md](glossary.md) | Names and terms | Papa Baga marked cut |
 | [PATHWELL_MAPS_L_CHAPTER_CONTRACT_MATRIX_2026-08-28.md](PATHWELL_MAPS_L_CHAPTER_CONTRACT_MATRIX_2026-08-28.md) | What each chapter must accomplish (W01–WC) | Each chapter's plan in the revision; later locks and rulings override it where they differ ([Decisions](../Revision/Decisions.md)) |
 | [pathwell_prose_voice.md](pathwell_prose_voice.md) | How the prose sounds, drawn from the author's Chapters 1–2 | Voice authority, after the [voice guide](../Sunday-Morning/Sources/Voice-Guide.md) |

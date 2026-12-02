@@ -1,6 +1,7 @@
 # Pathwell — MAPS_L Chapter Contract Matrix — 2026-08-28
 
-- State: `WORKING`
+- State: `WORKING — current-version reference under review`
+- **R75 (2026-12-02):** [Creative Intent](../../Creative-Intent-and-Human-Questions.md) governs creative development. Preserve explicit author locks, actual story causality and continuity. Thematic proof, agency rungs, mandatory value turns, later-payoff requirements and efficient chapter functions are hypotheses/diagnostics rather than obligations. This dated matrix is evidence of the earlier plan; do not use its dispositions to rewrite current chapters. R73 overrides the obsolete W16 cleanup-death staging. Reassess contracts as the relevant scene comes into scope.
 - Mode: **story architecture / reconciliation planning only — NO MANUSCRIPT CHAPTERS EDITED**
 - Companion documents:
   - `PATHWELL_MAPS_L_STORY_RECONCILIATION_ROADMAP_2026-08-27.md`
