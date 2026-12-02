@@ -3707,3 +3707,13 @@ Findings are in the [Composite README](Experiments/Composite/README.md#tone-pass
 **Downstream reconciliation (same pass):** Updated canon and character bible framing, story-file navigation, non-negotiables, contract matrix, Harada and plan status, exploratory guardrails and Shade trial. The [first downstream review](Emergence/GOALS-VERSUS-RULES-AUDIT-2026-11-17.md#2026-12-02--creative-foundation-adopted-first-downstream-review-r75p124) records the world-bible discrepancy and initial manuscript implications without changing established magic or prose. No new promise or Emergence artifact. Independent prose review and checker remain not applicable to this documentation change; no full manuscript audit claimed.
 
 **Next creative unit:** Explore ordinary Camp life with the existing scenes as evidence. Revisit specific commitments when experience or causality warrants it, not merely to finish a checklist.
+
+## P125, 2026-12-02: Question-led manuscript review
+
+**Authority:** Author requested reevaluation of the story under R75. Review only; no rewrite authorization.
+
+**Done:** Movement-level informed review of Ch1–18 from canonical files, targeted passages and prior comparative evidence. Findings appended to [goals-versus-rules audit](Emergence/GOALS-VERSUS-RULES-AUDIT-2026-11-17.md#2026-12-02--question-led-manuscript-review-p125), with chapter-specific strengths, concerns, and priorities. Existing decisions preserved; no mandatory character arc, new lore, or plot changes selected.
+
+**Routine:** (1) checked against Creative Intent, R40–R43, R65–R66 and R71–R75; (2) shapes unchanged; (3) prose checker not applicable, no prose changed; (4) diagnostic applied at movement level, not exhaustive line audit; (5) independent blind reader not available, not claimed; (6) replacement tics considered as review risks only; (7) human ambiguity protected; (8) records and status updated; ledger unchanged because no promise changed. No L-level change. Stale pre-chapter brief on named prune client flagged; R66 controls. No new artifact or ruling.
+
+**Lean:** Preserve the book's strongest experiential material and major approved outcomes. Start creative exploration with the crash/diner and the fear of losing the adventure, then Camp life. Treat the existing prose as the control and any rewrite as a candidate. 
