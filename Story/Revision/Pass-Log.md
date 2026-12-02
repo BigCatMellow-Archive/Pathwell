@@ -3689,3 +3689,13 @@ Findings are in the [Composite README](Experiments/Composite/README.md#tone-pass
 10. **Reporting — done:** trial, status and risks distinguished. **Independent tenth seat — pending/not required for a noncanonical plan**; strongest objection is that a delay engineered to extend Shade's life could undermine Pathwell's urgency and become exactly the padding the author fears. **Light Sunday touch — not applicable:** no story prose drafted.
 
 **STATUS:** Structural proposal saved, canonical Chapters 8–18 unchanged by P122. Next eligible unit is one bounded **experimental Camp relationship cycle** with source/control comparisons and timing test, subject to author selection before application.
+
+## P123, 2026-12-02: Write the Sequel question necessity gate
+
+**Authority:** R74. The author challenged the need to decide the universal origin of magic and asked that the resulting method be consistently enforced in agent instructions and notes.
+
+**Change:** Extended Writing Principles §1 to cover author-side inquiry, not just exposition. AGENTS §4 makes the necessity gate an explicit precondition for creative questions and §6 routes exploratory work to it; §7 distinguishes consequential unknowns from questions not needed yet. The existing exploratory guardrails link to the owning principle. R74 records the author's actual direction. No additional magical facts, chapter changes, or structural decisions are made.
+
+**After-every-pass applicability:** (1) targets and existing rulings checked against R23, R36, R71–R73 and Writing Principles §§1, 4, 11, 17, 18; (2) chapter shapes and Registry not applicable; (3) prose checker not applicable (documentation only); (4) scene diagnostic not applicable; (5) independent prose check not applicable (no story prose); (6) prose replacement-tic check not applicable; (7) deliberate ambiguity protected, with the cosmological question explicitly deferred; (8) change notes and Revision Status updated; Promise Ledger and Emergence index unchanged because no promise or new indexed artifact was created. Verify the exact committed instruction changes by rereading the default branch. No L-level changes.
+
+**Lean / boundary:** The narrative-necessity test includes wonder, attachment and reader experience, not solely plot advancement. Do not treat the gate as an excuse to eliminate breathing room or refuse explicitly requested exploration. The universal source of magic is not a blocker for Camp development. Existing chapter-level causality and established rules remain binding.
