@@ -3716,4 +3716,12 @@ Findings are in the [Composite README](Experiments/Composite/README.md#tone-pass
 
 **Routine:** (1) checked against Creative Intent, R40–R43, R65–R66 and R71–R75; (2) shapes unchanged; (3) prose checker not applicable, no prose changed; (4) diagnostic applied at movement level, not exhaustive line audit; (5) independent blind reader not available, not claimed; (6) replacement tics considered as review risks only; (7) human ambiguity protected; (8) records and status updated; ledger unchanged because no promise changed. No L-level change. Stale pre-chapter brief on named prune client flagged; R66 controls. No new artifact or ruling.
 
-**Lean:** Preserve the book's strongest experiential material and major approved outcomes. Start creative exploration with the crash/diner and the fear of losing the adventure, then Camp life. Treat the existing prose as the control and any rewrite as a candidate. 
+**Lean:** Preserve the book's strongest experiential material and major approved outcomes. Start creative exploration with the crash/diner and the fear of losing the adventure, then Camp life. Treat the existing prose as the control and any rewrite as a candidate.
+
+## P126, 2026-12-02: Diner emotional emphasis review
+
+**Authority:** Author asked to return to the established emotional question and approved review of Ch9, not a rewrite. **Evidence:** full current Ch9, Ch10 opening/reunion, existing Ch9 owner note, R40–R43 and November interview §§32–33. The reviser had unnecessarily repeated an already-answered author question; recovered the primary answer and corrected the approach. See [Ch9 owner note §7](Chapter-09-Character-Dynamics-and-Camp-Access-2026-10-13.md#7-2026-12-02--question-led-diner-review-p126).
+
+**Finding/lean:** Preserve the reveal, shift the immediate lived experience toward fear of losing access to the world and mixed motives for finding Pathwell. No new dialogue, mechanics, motivation lock or plot outcome selected. The next candidate may test a reaction and exit, with Ch10 framing checked, without settling the crash/recognition alternative.
+
+**Routine:** (1) author intent, decisions and text checked; (2) shapes unchanged; (3) checker not applicable, documentation only; (4) diagnostic applied to diner and immediate downstream framing; (5) independent prose review not applicable, no prose candidate drafted; (6) avoid replacing a responsibility speech with an identity speech; (7) leave the human question open; (8) note, pass log and status updated, ledger and Emergence index unchanged (no new promise or artifact). No L-level change.
