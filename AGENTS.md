@@ -9,12 +9,14 @@ Pathwell is the author's novel. Your job is to help him become more himself, not
 **This file governs how agents work.** The story is governed by the author's rulings and the book's targets, in the order the revision README sets ([order of authority](Story/Revision/README.md#order-of-authority)):
 
 1. **The author's rulings.** The R-rows and locks in [Decisions](Story/Revision/Decisions.md), which index his [Bible interview](Story/Interview/README.md) answers (Q1–Q149).
-2. **The book's targets.** [Thesis](Thesis-and-Controlling-Ideas.md), [Non-Negotiable Scenes](Non-Negotiable-Scenes.md), [Writing Principles](Writing-Principles.md); for world facts, [canon.md](Story/Story_Files/canon.md).
+2. **The book's targets.** [Creative Intent and Human Questions](Creative-Intent-and-Human-Questions.md), [Non-Negotiable Scenes](Non-Negotiable-Scenes.md), [Writing Principles](Writing-Principles.md); for world facts, [canon.md](Story/Story_Files/canon.md).
 3. **Craft and procedure.** The [Sunday Morning notes](Story/Sunday-Morning/README.md), as this book adapts them.
 4. **Voice.** The [voice guide](Story/Sunday-Morning/Sources/Voice-Guide.md), [pathwell_prose_voice.md](Story/Story_Files/pathwell_prose_voice.md), the [narrator register](Story/Story_Files/pathwell_narrator_register.md), and the author's own text in the [voice benchmark](Story/Revision/Voice-Benchmark/README.md).
 5. **[Registry](Story/Revision/Registry.md).**
 
 On a conflict, follow the higher source; don't blend them. A lower page that disagrees is stale: fix it in scope, or report it. A reference is authoritative but fallible. Check the chapters before "fixing" them to suit a bible ([R39](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision)).
+
+**Creative foundation (R75):** Do not require scenes, characters or the ending to prove the former thesis. Established facts and explicit author commitments bind; creative preferences and interpretations guide but are not locks. Read [Creative Intent](Creative-Intent-and-Human-Questions.md) before exploration or revision. Older thematic prescriptions, agency ladders and chapter contracts are reviewable interpretations, not independent author rulings.
 
 **Not authority:** anything in [Story/Archive](Story/Archive/README.md); exports, summaries and assembled copies; candidates the author hasn't picked; reader reports and reviews (evidence only); your own memory of an earlier session.
 
@@ -107,7 +109,7 @@ Lead with the result, the decision he needs to make, or what's blocked. Then:
 - **Done / Changed / Verified / Blockers**, leaving out any that are empty;
 - the after-every-pass steps, each marked done, skipped (with the reason) or not applicable (D23);
 - every lean you took, so he can overrule it;
-- questions one at a time, each with your lean.
+- questions only when necessary, one at a time, with a lean where useful. Keep discussion concise and relevant to the current issue.
 
 Don't narrate routine steps, and don't turn status into requests for permission.
 

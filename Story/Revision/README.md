@@ -13,7 +13,7 @@ It follows MAPS_L: **one concept, one owner**, linked rather than repeated. It h
 When two notes pull in different directions, each decides its own ground in this order ([R2](Decisions.md#the-authors-rulings-for-this-revision)):
 
 1. **[Decisions](Decisions.md):** The author's rulings, including his answers in the Bible interview (2026-08-21 to 08-27, Q1–Q149), which are indexed there.
-2. **The book's own targets:** [Thesis and Controlling Ideas](../../Thesis-and-Controlling-Ideas.md), [Non-Negotiable Scenes](../../Non-Negotiable-Scenes.md) and [Writing Principles](../../Writing-Principles.md). Non-Negotiable Scenes and two rows of the Thesis page were brought into line with the interview on 2026-09-30 ([R14](Decisions.md#the-authors-rulings-for-this-revision)). On facts about the world (how pruning, records and blobs work; who is who), [canon.md](../Story_Files/canon.md) and the interview's locks are the owner pages, as the Sunday Morning notes' [canon discipline](../Sunday-Morning/Rules.md#canon-discipline) would have it.
+2. **The book's own targets:** [Creative Intent and Human Questions](../../Creative-Intent-and-Human-Questions.md), [Non-Negotiable Scenes](../../Non-Negotiable-Scenes.md) and [Writing Principles](../../Writing-Principles.md). R75 supersedes the former thesis as a creative requirement; explicit author rulings and factual continuity remain binding. Older thematic prescriptions are reviewable guidance, not locks. On facts about the world (how pruning, records and blobs work; who is who), [canon.md](../Story_Files/canon.md) and the interview's locks are the owner pages, as the Sunday Morning notes' [canon discipline](../Sunday-Morning/Rules.md#canon-discipline) would have it.
 3. **Craft:** the Sunday Morning [Craft](../Sunday-Morning/Craft.md) page (the 17 telling principles, write how people talk, who writes what, the watch-list, the one-line test), read with the book's changes below. Its telling principles are adapted *from* Writing Principles; where the two differ, Writing Principles wins.
 
 **When editing words and sentences:** follow the [Sunday Morning line-editing protocol](../Sunday-Morning/Line-Editing-Protocol.md) (D26) for evidence, smallest intervention and regression checks, then the existing [reader](../Sunday-Morning/Reader-Protocol.md) and [after-every-pass](../Sunday-Morning/Pipeline.md#after-every-pass) checks. This is procedure, not a higher authority than Pathwell's author decisions, voice or on-page facts.
@@ -60,9 +60,9 @@ The Pipeline's [levels](../Sunday-Morning/Pipeline.md#development-levels-what-do
 
 The Sunday Morning [scene diagnostic](../Sunday-Morning/Craft.md#sunday-morning-scene-diagnostic), with its fifth question replaced ([W2](Decisions.md#working-decisions)), since "Would a reader brace here? Add warmth" enforces Sunday Morning tone:
 
-1. **What does the viewpoint character want in this scene?** "Nothing" or "to understand what's happening" means passive, unless the scene's job is breathing room ([Writing Principles 11](../../Writing-Principles.md#11-breathe-when-the-story-needs-possession)).
-2. **Therefore, but, or and then?** Fix "and then".
-3. **What changed from top to bottom?**
+1. **What are the characters doing, experiencing or wanting?** Curiosity, observation, ordinary life and choosing to follow someone can be sufficient.
+2. **Does the sequence make sense?** Consider causal, relational or experiential continuity, not mandatory plot advancement.
+3. **What does the scene contribute to the reading experience?** Change, discovery, pleasure and lived time all count.
 4. **Did anyone, including the narrator, explain what the scene already showed?** Cut it.
 5. **Deletion test:** "If this scene is removed, ______ becomes materially weaker." And before anything is lost: what has the reader been allowed to *have*? ([necessity test](../../Writing-Principles.md#universal-chapter-necessity-test))
 
@@ -74,7 +74,7 @@ Follow [Writing against sameness](Writing-Against-Sameness.md): map the scene's 
 
 Every revision pass ends with this, in order. It's the Pipeline's [routine](../Sunday-Morning/Pipeline.md#after-every-pass) with the first step replaced.
 
-1. **The book's targets first.** Check the pass against [Decisions](Decisions.md), the Thesis page's test ("If a character says the theme out loud, it's failed", which here includes the narrator) and the world's rules ([canon.md](../Story_Files/canon.md), [Writing Principles 17](../../Writing-Principles.md#17-rules-are-sacred-once-established)).
+1. **The book's intent and commitments first.** Check [Creative Intent](../../Creative-Intent-and-Human-Questions.md), [Decisions](Decisions.md) and [world rules](../Story_Files/canon.md). Do not grade conformity to a predetermined thesis. Ask what the change improves and what creative value it might erase.
 2. **Shapes before sentences.** If the pass changed an opening, engine, resolution or ending, update the [Registry's shapes](Registry.md#chapter-shapes) and check the neighbouring chapters for sameness. Do the same for [joke shapes](Registry.md#joke-shapes-already-used).
 3. **Run the checker** from the repository root, and compare the chapter's numbers with the author's own [pre-August Chapters 1–2](Voice-Benchmark/README.md). The numbers are a floor. The voice is judged by reading, against those chapters and the [narrator register guide](../Story_Files/pathwell_narrator_register.md)'s calibration lines ([two benchmarks](Writing-Against-Sameness.md#after-writing)):
 
@@ -96,7 +96,7 @@ Reorganized on 2026-09-30 so that there's one current version of anything ([R16]
 | --- | --- | --- | --- |
 | The manuscript | [Story/Chapters/](../Chapters/) `Chapter_01–18.txt`; `assemble_manuscript.py` | current; chapters last changed 2026-08-28 | the text under revision |
 | The author's rulings | the [Bible interview](../Interview/README.md) (2026-08-21 to 08-27, Q1–Q149), and [Decisions](Decisions.md) for everything since | authority | order of authority, 1 |
-| The book's targets | [Thesis](../../Thesis-and-Controlling-Ideas.md), [Non-Negotiable Scenes](../../Non-Negotiable-Scenes.md), [Writing Principles](../../Writing-Principles.md) | authority; the first two brought into line with the interview on 2026-09-30 | order of authority, 2 |
+| The book's targets | [Creative Intent](../../Creative-Intent-and-Human-Questions.md), [Non-Negotiable Scenes](../../Non-Negotiable-Scenes.md), [Writing Principles](../../Writing-Principles.md) | authority; the first two brought into line with the interview on 2026-09-30 | order of authority, 2 |
 | World, characters, chapter plans, voice | [Story_Files](../Story_Files/README.md): canon, world and character bibles, glossary, chapter contract matrix, pathwell_prose_voice, forbidden_patterns, the quote bank | current; stale bible lines corrected 2026-09-30 | owner pages for world facts; each chapter's contract is its plan |
 | Voice | [voice guide](../Sunday-Morning/Sources/Voice-Guide.md), [pathwell_prose_voice.md](../Story_Files/pathwell_prose_voice.md), the [narrator register guide](../Story_Files/pathwell_narrator_register.md), and the author's own pre-August Chapters 1–2 in the [voice benchmark](Voice-Benchmark/README.md) | authority | order of authority, 4 |
 | Chapter status | [Revision-Status.md](../../Revision-Status.md) | current | updated after every pass |

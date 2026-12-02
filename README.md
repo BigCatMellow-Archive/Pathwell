@@ -32,7 +32,7 @@ A literary urban fantasy novel. This repository keeps the **manuscript**, **expe
 | Instructions for AI agents | [AGENTS.md](AGENTS.md) (and [CLAUDE.md](CLAUDE.md)) |
 | Before changing a chapter | [Before you touch a chapter](Story/Revision/Before-You-Touch-A-Chapter.md) |
 | Chapter progress | [Revision-Status.md](Revision-Status.md) |
-| Story objectives | [Thesis and Controlling Ideas](Thesis-and-Controlling-Ideas.md), [Non-Negotiable Scenes](Non-Negotiable-Scenes.md), [Writing Principles](Writing-Principles.md) |
+| Story objectives | [Creative Intent and Human Questions](Creative-Intent-and-Human-Questions.md), [Non-Negotiable Scenes](Non-Negotiable-Scenes.md), [Writing Principles](Writing-Principles.md) |
 | Revision process | [Story/Revision](Story/Revision/README.md) |
 | Influences and reading | [Reading-List.md](Reading-List.md) |
 

@@ -28,9 +28,9 @@ Scenes should connect through consequence, complication, decision, or relationsh
 Not every transition must be mechanical plot causality. Character choices, social consequences, knowledge changes, and relationship shifts also count.
 
 ### 3. Every Scene Must Change Story State or Make Later Change Matter
-A scene does not need a dramatic positive/negative value flip to justify itself.
+A scene does not need a dramatic positive/negative value flip or a future payoff to justify itself. Discovery, humor, attachment and ordinary life can be valuable now.
 
-It does need to do at least one of these:
+Useful contributions include (not a mandatory checklist):
 
 - cause something;
 - change a relationship, knowledge state, practical condition, or expectation;
@@ -38,7 +38,7 @@ It does need to do at least one of these:
 - make a later loss or rupture hurt more;
 - create necessary contrast or recovery after a major event.
 
-If the story is materially unchanged when the scene disappears, cut or combine it.
+If deleting a scene improves the reading experience without losing something worthwhile, consider cutting or combining it. Plot state alone does not determine necessity.
 
 ### 4. Show the Iceberg's Tip
 Know more than the reader needs.
@@ -74,14 +74,8 @@ Those wants can:
 
 Do not reduce characters to one declared objective.
 
-### 7. Agency Is a Ladder
-Elizabeth's arc is **self-direction**, not magical empowerment.
-
-The climb should remain visible:
-
-> adaptation -> preference -> voluntary continuation -> refusal -> deliberate action -> ownership of consequence -> self-direction
-
-Large choices need smaller prior choices. Agency does not guarantee correct outcomes.
+### 7. Agency Is a Ladder — a former model, not a requirement
+Elizabeth remains nonmagical under author decisions. The earlier progression is a possible reading of the current manuscript, not a required arc. Elizabeth may choose to follow, act unexpectedly, retreat, make mistakes or change without understanding how. Preserve credible preparation for consequential decisions without engineering rungs.
 
 ### 8. Pressure the Character's Self-Story
 Do not force every major character into one neat "Lie" that the story disproves.
@@ -233,14 +227,12 @@ A sentence sounding good is not proof that it belongs. Story, POV, and character
 
 ## Universal Chapter Necessity Test
 
-**Required for every chapter and substantial new scene.**
+**Optional diagnostic where a chapter's value or pacing is in doubt.**
 
-A chapter should not survive merely because it contains good prose, useful lore, a fun set piece, or material we are fond of.
-
-Before drafting, preserving, expanding, or approving a chapter, answer all six questions.
+A chapter may earn its place through pleasure, wonder, relationship, atmosphere or discovery now, as well as later consequences. Use relevant questions only. Do not manufacture a payoff, agency rung or conflict to satisfy a test. [Creative Intent](Creative-Intent-and-Human-Questions.md) governs.
 
 ### 1. What later moment is this chapter helping earn?
-Name the later choice, sacrifice, revelation, relationship turn, location loss, payoff, or emotional result that would be weaker without it.
+If a later moment benefits, name it. Present experiential value is sufficient too.
 
 ### 2. What exactly is missing without it?
 Be specific:
@@ -285,7 +277,7 @@ Complete:
 
 If the blank cannot be filled specifically, cut or redesign the scene.
 
-If two scenes fill the blank with essentially the same answer, combine them.
+If two scenes serve similar purposes, test whether combining them loses lived time or rhythm before cutting.
 
 ### 6. Before taking something away, what has the reader been allowed to have?
 For every person, place, relationship, object, identity, hope, or possibility that will later be lost, damaged, surrendered, or transformed, identify the reader's **lived memory of it beforehand**.
@@ -296,9 +288,9 @@ A loss should hurt because the reader remembers **having**, not because narratio
 
 ### Governing expansion rule
 
-> **Never add material because the manuscript is short. Add material only because the existing story asks the reader to feel, believe, understand, or mourn something it has not yet earned.**
+> **Do not expand to hit a length quota. Make room for the story to live, discover, entertain or earn what it needs. Not every new experience must serve a later payoff.**
 
-Before adding a new scene, first ask whether an already-necessary scene can carry the missing function.
+Consider an existing scene where that helps; do not compress lived experience merely to combine functions.
 
 ### Memory-before-loss rule
 
