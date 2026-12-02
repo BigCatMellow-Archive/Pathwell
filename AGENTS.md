@@ -52,6 +52,8 @@ Ask first, or put it in a candidate for him to pick, when a change would:
 - settle anything the records leave open on purpose, or add new lore, mechanics or backstory ([R23](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision): use what the book already has);
 - archive, delete or restructure a record.
 
+**Before asking or answering a creative question, apply [Write the Sequel](Writing-Principles.md#1-write-the-sequel) to the development process itself.** Name what would materially change in the current story or reader experience depending on the answer. Resolve necessary practical questions only to the needed depth; let the story inhabit its human questions; set aside questions with no present narrative need. Do not convert an interesting tangent into an author decision, research task, blocker or speculative lock. R36's permission to take a lean does not require settling an unnecessary question. If a question fails this gate, return to concrete characters, scenes, ordinary life or discovery. See [R74](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision) and the [exploratory guardrails](Story/Revision/Emergence/EXPLORATORY-GUARDRAILS-2026-11-20.md).
+
 Inside that boundary, don't ask permission for routine steps. On your own questions, take your lean, apply it and list it for him to overrule ([R36](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision)). Push back when a request or note has a cost, with the reason and an alternative ([R26](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision)). Don't agree just to agree.
 
 ## 5. The loop
@@ -80,6 +82,7 @@ Stop when the pass is done, when you reach something only the author can decide,
 | Testing a consequential decision nobody has argued against | [the tenth seat](Story/Sunday-Morning/Pipeline.md#the-tenth-seat-narrow-d21); reports go in [Tenth-Seat](Story/Revision/Tenth-Seat/) |
 | Sameness or AI tells | [AI tells in Pathwell](Story/Revision/AI-Tells.md) (awareness, not rules; detector scores aren't targets, [R17](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision)) |
 | Setups and payoffs | [Promise Ledger](Story/Revision/Promise-Ledger.md) |
+| Creative exploration, worldbuilding, or author interviews | [Write the Sequel](Writing-Principles.md#1-write-the-sequel) (question necessity gate); [exploratory guardrails](Story/Revision/Emergence/EXPLORATORY-GUARDRAILS-2026-11-20.md) |
 | World facts, names, characters | [Story_Files](Story/Story_Files/README.md): canon, world and character bibles, [glossary](Story/Story_Files/glossary.md) |
 | What a chapter must accomplish | its contract in the [chapter contract matrix](Story/Story_Files/PATHWELL_MAPS_L_CHAPTER_CONTRACT_MATRIX_2026-08-28.md); later rulings win |
 
@@ -91,7 +94,7 @@ Stop when the pass is done, when you reach something only the author can decide,
 - **Ideas and lessons** are `IDEA-NNNN` and `INS-NNNN` pages. A lesson that changes how the work is done is folded into the method page that owns it, not left as a note.
 - **One concept, one owner.** Before creating a page, find the page that already owns the concept and add to it. Link, don't restate.
 - **One current version of anything** ([R16](Story/Revision/Decisions.md#the-authors-rulings-for-this-revision)). Superseded material moves to [Story/Archive](Story/Archive/README.md) in the same change, with a line in its index saying what replaced it.
-- **Keep UNKNOWN unknown.** Don't fill a gap in the records with a guess. Mark it open and ask, or take a lean and list it.
+- **Keep UNKNOWN unknown.** Don't fill a gap in the records with a guess. If the story actually needs the answer, mark it open and ask, or take an authorized lean and list it. Otherwise leave it undefined; do not create an obligation to resolve it.
 
 ## 8. Independence
 
