@@ -7,6 +7,17 @@
 ### 1. Write the Sequel
 The sequel assumes you were there. Characters do not explain gravity and they should not explain magic merely for the reader. Let people speak from lived familiarity. Explain only what the current character, relationship, or situation would naturally make visible.
 
+**Write the Sequel applies to development as well as exposition.** Before asking the author a worldbuilding or character question, proposing an answer, researching it, or turning it into an open item, identify what the current story needs from the answer. Ask: **What concrete scene, choice, consequence, continuity problem, or reader experience would be materially different if we answered this differently?** If none can be identified, leave the question unasked or set it aside; do not choose a preferred answer just to complete a system.
+
+Distinguish three kinds of questions:
+- **Necessary to answer:** the minimum practical knowledge needed for coherent action, established rules, credible behavior, or an experience the story needs. Resolve only as far as necessary.
+- **Worth inhabiting:** human, ethical, emotional or philosophical questions that give the novel life. Explore them through experience and contradiction without requiring a final answer.
+- **Not needed yet:** deeper origins, taxonomies, motives or explanations that make no material difference to the story now. Do not turn these into blockers, mandatory research, interview prompts or speculative canon.
+
+For example, the story may need to know whether Camp can choose its destination, or what a magical tradesperson can actually do. It does not currently need to decide whether magic exists independently of humanity or originates in human expression. Both possibilities can remain undefined. A practitioner can be interesting without a completed cosmology.
+
+This is not a prohibition on curiosity, wonder, ordinary life, discovery or useful backstage knowledge (see §§4, 11 and 18). The test is narrative relevance, not immediate plot advancement. Build outward from lived experience; do not dig toward ultimate explanations merely because an interesting idea suggests another question. Revisit a deferred question when a concrete story need arises, or when the author expressly wants to explore it.
+
 ### 2. Therefore, But — Avoid And Then
 Scenes should connect through consequence, complication, decision, or relationship pressure.
 
