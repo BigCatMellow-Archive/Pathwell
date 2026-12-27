@@ -4,6 +4,10 @@ Status: Local discovery registry; NOT a MAP-system global registry
 Framework: [MAP Emergence](https://github.com/BigCatMellow/MAPS_Lean/tree/main/legacy/MAP-System/MAP_System/emergence)
 Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54); extended to **all 18 chapters** in the 2026-10-16 sweep
 
+## Voice review plan (2026-12-27)
+
+- [**Start or resume the review**](VOICE-REVIEW-PLAN-2026-12-27.md) — 18-chapter comparison plan, author-led conversations using Rung Teaching, MAPSL evidence checks and session record. First discussion planned for the Chapter 9 drive. No manuscript edits.
+
 ## Voice and the pull (2026-12-27)
 
 - [**What makes a sentence sound like Pathwell?**](VOICE-AND-THE-PULL-2026-12-27.md) — the author prefers the pull alone. Includes the two aims of the AI collaboration and comparisons of wit, personification and tenderness across drafts.
