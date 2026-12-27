@@ -4,6 +4,10 @@ Status: Local discovery registry; NOT a MAP-system global registry
 Framework: [MAP Emergence](https://github.com/BigCatMellow/MAPS_Lean/tree/main/legacy/MAP-System/MAP_System/emergence)
 Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54); extended to **all 18 chapters** in the 2026-10-16 sweep
 
+## Whole-book forward and backward developmental review (2026-12-26)
+
+- [**Full developmental review**](WHOLE-BOOK-FORWARD-BACKWARD-REVIEW-2026-12-26.md) — all 18 chapters, ending-to-opening dependencies, relationship groundwork, Shade's unrealized future, thematic over-coherence, pacing recommendations and subjective ratings. **Informed feedback only; no author rulings, chapter changes, or L4 approval.**
+
 ## November author-led interview and scene review — current navigation (2026-11-24)
 
 - [**Scene-by-scene decision index**](../../Interview/2026-11-REVIEW-INDEX.md) — current ten-scene status, topic locator, the current interview entries and source links, live open questions and cross-scene dependencies.
