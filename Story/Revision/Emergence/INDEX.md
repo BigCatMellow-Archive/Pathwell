@@ -4,6 +4,10 @@ Status: Local discovery registry; NOT a MAP-system global registry
 Framework: [MAP Emergence](https://github.com/BigCatMellow/MAPS_Lean/tree/main/legacy/MAP-System/MAP_System/emergence)
 Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54); extended to **all 18 chapters** in the 2026-10-16 sweep
 
+## Author conversation on free will and friendship (2026-12-27)
+
+- [**How do you show someone losing free will?**](AUTHOR-CONVERSATION-2026-12-27.md) — the author's clarification about potential, how Shade and Pathwell hear the narrator, Elizabeth's life outside the adventure, the coffee connection and the unresolved question of Shade's resistance. Working-draft evidence and reader interpretations are labeled separately.
+
 ## Whole-book forward and backward developmental review (2026-12-26)
 
 - [**Full developmental review**](WHOLE-BOOK-FORWARD-BACKWARD-REVIEW-2026-12-26.md) — all 18 chapters, ending-to-opening dependencies, relationship groundwork, Shade's unrealized future, thematic over-coherence, pacing recommendations and subjective ratings. **Informed feedback only; no author rulings, chapter changes, or L4 approval.**
