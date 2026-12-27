@@ -4,6 +4,8 @@
 
 This companion to the [forward and backward review](WHOLE-BOOK-FORWARD-BACKWARD-REVIEW-2026-12-26.md) records the author's account of developing *Pathwell*. It distinguishes the author's intent, scenes in a working draft, and reader interpretations. It leaves the current chapters, formal rulings and ending intact.
 
+> **Later clarification.** The author wants the pull alone to convey lost free will. The audible narrator below is an earlier experiment. See [Voice and the pull](VOICE-AND-THE-PULL-2026-12-27.md) for the current direction and passage comparisons.
+
 ## The problem that gave rise to the narrator
 
 The author asked, “how do you demonstrate in a story that a character is losing free will.” Every character already does what the writer puts on the page. What could a reader experience that would make the loss perceptible?
