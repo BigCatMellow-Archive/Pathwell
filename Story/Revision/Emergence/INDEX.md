@@ -4,9 +4,13 @@ Status: Local discovery registry; NOT a MAP-system global registry
 Framework: [MAP Emergence](https://github.com/BigCatMellow/MAPS_Lean/tree/main/legacy/MAP-System/MAP_System/emergence)
 Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54); extended to **all 18 chapters** in the 2026-10-16 sweep
 
+## Voice and the pull (2026-12-27)
+
+- [**What makes a sentence sound like Pathwell?**](VOICE-AND-THE-PULL-2026-12-27.md) — the author prefers the pull alone. Includes the two aims of the AI collaboration and comparisons of wit, personification and tenderness across drafts.
+
 ## Author conversation on free will and friendship (2026-12-27)
 
-- [**How do you show someone losing free will?**](AUTHOR-CONVERSATION-2026-12-27.md) — the author's clarification about potential, how Shade and Pathwell hear the narrator, Elizabeth's life outside the adventure, the coffee connection and the unresolved question of Shade's resistance. Working-draft evidence and reader interpretations are labeled separately.
+- [**How do you show someone losing free will?**](AUTHOR-CONVERSATION-2026-12-27.md) — the author's clarification about potential, the earlier experiment with an audible narrator, Elizabeth's life outside the adventure, the coffee connection and the unresolved question of Shade's resistance. Working-draft evidence and reader interpretations are labeled separately.
 
 ## Whole-book forward and backward developmental review (2026-12-26)
 
