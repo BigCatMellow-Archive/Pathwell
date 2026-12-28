@@ -1,6 +1,6 @@
 # Pathwell voice review plan
 
-**December 27, 2026 · Ready to begin · Discussion and evidence only**
+**December 27, 2026 · Chapter 9 in progress · Discussion and evidence only**
 
 Can we keep the improvements in the novel while giving the author more control over what survives an edit? This plan pairs a review of all 18 chapters with short conversations about the author's own sentences. The author can follow the review without doing 18 lessons.
 
@@ -11,9 +11,9 @@ Can we keep the improvements in the novel while giving the author more control o
 | Current state | Where to pick up |
 | --- | --- |
 | Completed groundwork | [October audit](VOICE-RECOVERY-2026-10-26.md), [13 provisional comparisons in Chapters 1–3](VOICE-RECOVERY-CH01-03-2026-10-26.md), [December discussion and examples](VOICE-AND-THE-PULL-2026-12-27.md). Earlier findings need checking against the live text. |
-| Current step | Plan saved. No chapters signed off under this plan. No independent learning assessment yet. |
+| Current step | Chapter 9 drive in progress. The author has identified the stars and contrasted them with the roadside details. |
 | First conversation | Read the opening drive in [Chapter 9](../../Chapters/Chapter_09.txt) through the song alongside the radio passage near the end of the [earlier drive](../Voice-Benchmark/Author_Chapter_06-07_from-Pathwell-Working-docx.txt). Stop before the diner. |
-| First prompt | **Which line in this drive sounds most like you?** Let the author answer before giving an editorial reading. |
+| Next prompt | Read the current sentence about Elizabeth knowing the words to the song. What, if anything, does it feel like to be Elizabeth in that moment? |
 | Decision boundary | The author chooses what feels true. No passage has been selected for replacement. |
 
 At the next session, read this table, the latest entry below and the two relevant sources. Verify that the passage still exists. If it changed, retain the earlier observation with its version and assess the new wording separately. Resume from the last unanswered question, skipping anything the author has already answered.
@@ -73,3 +73,5 @@ Maintain the resume table above and append only material progress here. Each ent
 **Date and chapters reviewed** · source versions and evidence links · what the author noticed independently · what help was given · editorial finding and counterexample · author choice or open question · next passage and one prompt.
 
 **December 27, 2026** · Plan recorded. The author has already identified wit, irreverence, heart, sentence structure and concern about overediting personification. Prior examples are available in the December notes. Begin with the Chapter 9 drive. No new comparison exercise has been run.
+
+**December 28, 2026 · Chapter 9 drive** · In the two linked passages above, the author independently picked “The stars following her, as the mile markers passed by in a reflective blur.” The author described sitting in the car watching the stars stand still. After the assistant pointed out the contrast in motion and asked about the revised roadside details, the author said, “It's describing a place not a feeling”. Editorial reading for discussion only — the stars let this reader experience the ride from inside the car. The roadside details may evoke a mood for other readers. No edit chosen. Next, look at the song in the same scene.
