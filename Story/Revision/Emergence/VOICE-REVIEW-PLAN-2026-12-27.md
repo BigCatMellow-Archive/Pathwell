@@ -6,6 +6,8 @@ Can we keep the improvements in the novel while giving the author more control o
 
 ## Resume here
 
+[Conversation record and marked gaps](PATHWELL-CONVERSATION-2026-12-26-27.md) · [Continuation prompt](PATHWELL-CONVERSATION-2026-12-26-27.md#25-handoff-prompt)
+
 | Current state | Where to pick up |
 | --- | --- |
 | Completed groundwork | [October audit](VOICE-RECOVERY-2026-10-26.md), [13 provisional comparisons in Chapters 1–3](VOICE-RECOVERY-CH01-03-2026-10-26.md), [December discussion and examples](VOICE-AND-THE-PULL-2026-12-27.md). Earlier findings need checking against the live text. |
