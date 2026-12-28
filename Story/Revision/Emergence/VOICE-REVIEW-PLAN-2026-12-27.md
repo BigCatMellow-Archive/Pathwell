@@ -1,6 +1,6 @@
 # Pathwell voice review plan
 
-**December 27, 2026 · Chapter 9 in progress · Discussion and evidence only**
+**December 27, 2026 · Review complete December 28 · Discussion and evidence only**
 
 Can we keep the improvements in the novel while giving the author more control over what survives an edit? This plan pairs a review of all 18 chapters with short conversations about the author's own sentences. The author can follow the review without doing 18 lessons.
 
@@ -11,12 +11,11 @@ Can we keep the improvements in the novel while giving the author more control o
 | Current state | Where to pick up |
 | --- | --- |
 | Completed groundwork | [October audit](VOICE-RECOVERY-2026-10-26.md), [13 provisional comparisons in Chapters 1–3](VOICE-RECOVERY-CH01-03-2026-10-26.md), [December discussion and examples](VOICE-AND-THE-PULL-2026-12-27.md). Earlier findings need checking against the live text. |
-| Current step | Chapter 9 drive in progress. The author has identified the stars and contrasted them with the roadside details. |
-| First conversation | Read the opening drive in [Chapter 9](../../Chapters/Chapter_09.txt) through the song alongside the radio passage near the end of the [earlier drive](../Voice-Benchmark/Author_Chapter_06-07_from-Pathwell-Working-docx.txt). Stop before the diner. |
-| Next prompt | Read the current sentence about Elizabeth knowing the words to the song. What, if anything, does it feel like to be Elizabeth in that moment? |
+| Current step | [Read the completed 18-chapter comparison](VOICE-REVIEW-2026-12-28.md). The author prefers concise findings and occasional consequential choices. |
+| Next session | No pending exercise. If the author wants to discuss a tradeoff, start with the two meanings of coffee in Chapters 9–10. No changes selected. |
 | Decision boundary | The author chooses what feels true. No passage has been selected for replacement. |
 
-At the next session, read this table, the latest entry below and the two relevant sources. Verify that the passage still exists. If it changed, retain the earlier observation with its version and assess the new wording separately. Resume from the last unanswered question, skipping anything the author has already answered.
+Use the completed review and latest entry below ahead of the earlier handoff prompt. Lead with findings. Reserve guided questions for when the author asks for help with a specific issue.
 
 ## What success looks like
 
@@ -36,9 +35,9 @@ The final account needs defensible patterns. Patterns need comparisons across di
 | 4. Understand | Bring a few consequential or genuinely debatable examples to the author, one at a time. Use the conversation below. | Record the author's reasoning separately from help given. Try a different passage when the author wants practice. |
 | 5. Decide | Summarize what to protect, what benefits from refinement and what remains a matter of taste. Read the findings backward against their sources. | Deliver a short, example-led guide, linked evidence, coverage and unresolved choices. An isolated preference stays local. |
 
-The author can begin the first conversation immediately. The wider review can proceed independently of individual taste questions by marking them open.
+The comparison can proceed without resolving every question of taste. Leave debatable examples open.
 
-## How a conversation works
+## Optional guided discussion
 
 Adapt [Rung Teaching](https://github.com/BigCatMellow/Rung_Teaching/blob/main/AGENTS.md) and its [story example](https://github.com/BigCatMellow/Rung_Teaching/blob/main/wiki/Example-Story-Session.md) to ordinary conversation. Keep the method in the background.
 
@@ -74,4 +73,6 @@ Maintain the resume table above and append only material progress here. Each ent
 
 **December 27, 2026** · Plan recorded. The author has already identified wit, irreverence, heart, sentence structure and concern about overediting personification. Prior examples are available in the December notes. Begin with the Chapter 9 drive. No new comparison exercise has been run.
 
-**December 28, 2026 · Chapter 9 drive** · In the two linked passages above, the author independently picked “The stars following her, as the mile markers passed by in a reflective blur.” The author described sitting in the car watching the stars stand still. After the assistant pointed out the contrast in motion and asked about the revised roadside details, the author said, “It's describing a place not a feeling”. Editorial reading for discussion only — the stars let this reader experience the ride from inside the car. The roadside details may evoke a mood for other readers. No edit chosen. Next, look at the song in the same scene.
+**December 28, 2026 · Chapter 9 drive** · In the two linked passages above, the author independently picked “The stars following her, as the mile markers passed by in a reflective blur.” The author described sitting in the car watching the stars stand still. After the assistant pointed out the contrast in motion and asked about the revised roadside details, the author said, “It's describing a place not a feeling”. Editorial reading for discussion only — the stars let this reader experience the ride from inside the car. The roadside details may evoke a mood for other readers. No edit chosen. The song was discussed briefly.
+
+**December 28, 2026 · Review complete.** The author tentatively agreed that knowing the song by heart had a similar effect, then flagged the extended questioning. The author accepted a reviewer-led comparison. [Findings and evidence](VOICE-REVIEW-2026-12-28.md) cover Chapters 1–18 and recheck the October ledger. The author’s observation about the stars stands on its own. No further teaching exercise, author selection or manuscript pass is pending. Keep future discussion brief. No independent skill assessment was attempted.
