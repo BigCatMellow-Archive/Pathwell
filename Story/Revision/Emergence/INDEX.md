@@ -4,11 +4,13 @@ Status: Local discovery registry; NOT a MAP-system global registry
 Framework: [MAP Emergence](https://github.com/BigCatMellow/MAPS_Lean/tree/main/legacy/MAP-System/MAP_System/emergence)
 Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54); extended to **all 18 chapters** in the 2026-10-16 sweep
 
-## Voice review plan (2026-12-27)
+## Voice review (2026-12-28)
+
+[Findings across all 18 chapters](VOICE-REVIEW-2026-12-28.md) · Source-linked examples, the author's reading of the stars, and the change in what the coffee means.
 
 [Conversation record and marked gaps](PATHWELL-CONVERSATION-2026-12-26-27.md) · [Continuation prompt](PATHWELL-CONVERSATION-2026-12-26-27.md#25-handoff-prompt)
 
-- [**Start or resume the review**](VOICE-REVIEW-PLAN-2026-12-27.md) — 18-chapter comparison plan, author-led conversations using Rung Teaching, MAPSL evidence checks and session record. First discussion planned for the Chapter 9 drive. No manuscript edits.
+- [**Review plan and session record**](VOICE-REVIEW-PLAN-2026-12-27.md) — 18-chapter comparison plan, author-led conversations using Rung Teaching, MAPSL evidence checks and session record. Comparison complete. Future discussion is reviewer-led. No manuscript edits.
 
 ## Voice and the pull (2026-12-27)
 
