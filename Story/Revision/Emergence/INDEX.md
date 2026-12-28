@@ -6,6 +6,8 @@ Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54)
 
 ## Voice review plan (2026-12-27)
 
+[Conversation record and marked gaps](PATHWELL-CONVERSATION-2026-12-26-27.md) · [Continuation prompt](PATHWELL-CONVERSATION-2026-12-26-27.md#25-handoff-prompt)
+
 - [**Start or resume the review**](VOICE-REVIEW-PLAN-2026-12-27.md) — 18-chapter comparison plan, author-led conversations using Rung Teaching, MAPSL evidence checks and session record. First discussion planned for the Chapter 9 drive. No manuscript edits.
 
 ## Voice and the pull (2026-12-27)
