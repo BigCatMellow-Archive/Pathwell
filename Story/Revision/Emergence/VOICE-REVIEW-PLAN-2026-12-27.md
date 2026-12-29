@@ -12,7 +12,7 @@ Can we keep the improvements in the novel while giving the author more control o
 | --- | --- |
 | Completed groundwork | [October audit](VOICE-RECOVERY-2026-10-26.md), [13 provisional comparisons in Chapters 1–3](VOICE-RECOVERY-CH01-03-2026-10-26.md), [December discussion and examples](VOICE-AND-THE-PULL-2026-12-27.md). Earlier findings need checking against the live text. |
 | Current step | [Read the completed 18-chapter comparison](VOICE-REVIEW-2026-12-28.md). The author prefers concise findings and occasional consequential choices. |
-| Next session | No pending exercise. If the author wants to discuss a tradeoff, start with the two meanings of coffee in Chapters 9–10. No changes selected. |
+| Next session | [Elizabeth and the silence she used to fill](ELIZABETH-AND-THE-SILENCE-2026-12-29.md) follows the relationship back from the invitation. No pending exercise or selected edit. |
 | Decision boundary | The author chooses what feels true. No passage has been selected for replacement. |
 
 Use the completed review and latest entry below ahead of the earlier handoff prompt. Lead with findings. Reserve guided questions for when the author asks for help with a specific issue.
@@ -76,3 +76,5 @@ Maintain the resume table above and append only material progress here. Each ent
 **December 28, 2026 · Chapter 9 drive** · In the two linked passages above, the author independently picked “The stars following her, as the mile markers passed by in a reflective blur.” The author described sitting in the car watching the stars stand still. After the assistant pointed out the contrast in motion and asked about the revised roadside details, the author said, “It's describing a place not a feeling”. Editorial reading for discussion only — the stars let this reader experience the ride from inside the car. The roadside details may evoke a mood for other readers. No edit chosen. The song was discussed briefly.
 
 **December 28, 2026 · Review complete.** The author tentatively agreed that knowing the song by heart had a similar effect, then flagged the extended questioning. The author accepted a reviewer-led comparison. [Findings and evidence](VOICE-REVIEW-2026-12-28.md) cover Chapters 1–18 and recheck the October ledger. The author’s observation about the stars stands on its own. No further teaching exercise, author selection or manuscript pass is pending. Keep future discussion brief. No independent skill assessment was attempted.
+
+**December 29, 2026 · Character discussion.** [Elizabeth and the silence she used to fill](ELIZABETH-AND-THE-SILENCE-2026-12-29.md) traces Elizabeth's private reactions, friendships and curiosity. The distinction between inviting someone and feeling sought out is an editorial observation. No author decision requested.
