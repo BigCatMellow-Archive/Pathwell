@@ -4,6 +4,10 @@ Status: Local discovery registry; NOT a MAP-system global registry
 Framework: [MAP Emergence](https://github.com/BigCatMellow/MAPS_Lean/tree/main/legacy/MAP-System/MAP_System/emergence)
 Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54); extended to **all 18 chapters** in the 2026-10-16 sweep
 
+## Elizabeth and friendship (2026-12-29)
+
+[Elizabeth and the silence she used to fill](ELIZABETH-AND-THE-SILENCE-2026-12-29.md) · A reading from the last invitation back to the welcome party. No manuscript changes.
+
 ## Voice review (2026-12-28)
 
 [Findings across all 18 chapters](VOICE-REVIEW-2026-12-28.md) · Source-linked examples, the author's reading of the stars, and the change in what the coffee means.
