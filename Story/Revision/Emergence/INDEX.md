@@ -4,6 +4,10 @@ Status: Local discovery registry; NOT a MAP-system global registry
 Framework: [MAP Emergence](https://github.com/BigCatMellow/MAPS_Lean/tree/main/legacy/MAP-System/MAP_System/emergence)
 Original scope: Shade / Pathwell / Elizabeth at the Camp climax (Rung Q28–Q54); extended to **all 18 chapters** in the 2026-10-16 sweep
 
+## Friendship and the first call (2026-12-31)
+
+[Who thinks of Elizabeth first?](FRIENDSHIP-AND-THE-FIRST-CALL-2026-12-31.md) · Milo’s rematch, Pathwell’s choice of audience and the final invitation.
+
 ## Elizabeth and friendship (2026-12-29)
 
 [Elizabeth and the silence she used to fill](ELIZABETH-AND-THE-SILENCE-2026-12-29.md) · A reading from the last invitation back to the welcome party. No manuscript changes.
