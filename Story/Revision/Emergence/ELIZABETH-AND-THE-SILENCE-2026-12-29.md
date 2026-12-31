@@ -4,6 +4,8 @@
 
 The [author's description of Elizabeth](AUTHOR-CONVERSATION-2026-12-27.md) gives us a woman who thinks about others, longs to be thought of, and sometimes makes herself hard to reach. The strongest evidence in the book is what she does when a conversation runs out.
 
+**December 31 follow-up.** [Who thinks of Elizabeth first?](FRIENDSHIP-AND-THE-FIRST-CALL-2026-12-31.md) revisits the earlier reading in light of Milo's rematch and considers Pathwell's side of the friendship.
+
 ## Read the ending backward
 
 In Chapter 18 Elizabeth has called Pathwell, asked him to take her back to the bookstore and waited for him to ask why. He leaves it up to her. [“I want to see it when nothing is chasing us,”](https://github.com/BigCatMellow-Archive/Pathwell/blob/e65f714951a260dbdb6bf3374425ad829f6a0203/Story/Chapters/Chapter_18.txt#L104) she says.
